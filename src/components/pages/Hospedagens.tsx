@@ -769,7 +769,7 @@ export default function Hospedagens() {
   )
 }
 
-function Info({ label, value }: { label: string value: string }) {
+function Info({ label, value }: { label: string; value: string }) {
   return (
     <div className="summary-item">
       <span>{label}</span>
