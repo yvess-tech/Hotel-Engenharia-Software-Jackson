@@ -4,13 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d066661a-c5ce-4082-b4d7-22267333271e" name="Changes" comment="alteração 28/10/2026">
+    <list default="true" id="d066661a-c5ce-4082-b4d7-22267333271e" name="Changes" comment="Atualização Projeto">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/AppShell.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/AppShell.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/HotelOperationsContext.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/HotelOperationsContext.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/pages/Consumos.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/pages/Consumos.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/pages/Hospedagens.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/pages/Hospedagens.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/components/pages/Quartos.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/pages/Quartos.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -221,103 +216,15 @@
       <option name="project" value="LOCAL" />
       <updated>1791256036845</updated>
     </task>
-    <task id="LOCAL-00006" summary="teste de segurança">
+    <task id="LOCAL-00006" summary="Atualização Projeto">
       <option name="closed" value="true" />
-      <created>1791256931255</created>
+      <created>1791416699562</created>
       <option name="number" value="00006" />
       <option name="presentableId" value="LOCAL-00006" />
       <option name="project" value="LOCAL" />
-      <updated>1791256931255</updated>
+      <updated>1791416699562</updated>
     </task>
-    <task id="LOCAL-00007" summary="alteração 12/10/2026">
-      <option name="closed" value="true" />
-      <created>1791847271662</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1791847271662</updated>
-    </task>
-    <task id="LOCAL-00008" summary="alteração 12/10/2026">
-      <option name="closed" value="true" />
-      <created>1791848253489</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1791848253489</updated>
-    </task>
-    <task id="LOCAL-00009" summary="alteração 12/10/2026">
-      <option name="closed" value="true" />
-      <created>1791852575610</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1791852575610</updated>
-    </task>
-    <task id="LOCAL-00010" summary="alteração 12/10/2026">
-      <option name="closed" value="true" />
-      <created>1791852598197</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1791852598197</updated>
-    </task>
-    <task id="LOCAL-00011" summary="alteração 12/10/2026">
-      <option name="closed" value="true" />
-      <created>1792454295490</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1792454295490</updated>
-    </task>
-    <task id="LOCAL-00012" summary="alteração 19/10/2026">
-      <option name="closed" value="true" />
-      <created>1792455300205</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1792455300205</updated>
-    </task>
-    <task id="LOCAL-00013" summary="alteração 19/10/2026">
-      <option name="closed" value="true" />
-      <created>1793154819902</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1793154819902</updated>
-    </task>
-    <task id="LOCAL-00014" summary="alteração 27/10/2026">
-      <option name="closed" value="true" />
-      <created>1793154833809</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1793154833809</updated>
-    </task>
-    <task id="LOCAL-00015" summary="alteração 27/10/2026">
-      <option name="closed" value="true" />
-      <created>1793156141503</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1793156141503</updated>
-    </task>
-    <task id="LOCAL-00016" summary="alteração 28/10/2026">
-      <option name="closed" value="true" />
-      <created>1793227257579</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1793227257579</updated>
-    </task>
-    <task id="LOCAL-00017" summary="alteração 28/10/2026">
-      <option name="closed" value="true" />
-      <created>1793227263107</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1793227263107</updated>
-    </task>
-    <option name="localTasksCounter" value="18" />
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -338,10 +245,7 @@
     <MESSAGE value="Versão 1  projeto de hotel" />
     <MESSAGE value="Correções de erros de projeto" />
     <MESSAGE value="teste de segurança" />
-    <MESSAGE value="alteração 12/10/2026" />
-    <MESSAGE value="alteração 19/10/2026" />
-    <MESSAGE value="alteração 27/10/2026" />
-    <MESSAGE value="alteração 28/10/2026" />
-    <option name="LAST_COMMIT_MESSAGE" value="alteração 28/10/2026" />
+    <MESSAGE value="Atualização Projeto" />
+    <option name="LAST_COMMIT_MESSAGE" value="Atualização Projeto" />
   </component>
 </project>
