@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d066661a-c5ce-4082-b4d7-22267333271e" name="Changes" comment="Atualização Projeto">
+    <list default="true" id="d066661a-c5ce-4082-b4d7-22267333271e" name="Changes" comment="alteração 30/11/2026">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -41,23 +41,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.9062560621461433" />
-      <entry key="MS500" value="6.674881345151342" />
-      <entry key="S2" value="21.859739497293006" />
-      <entry key="S5" value="42.79799860059484" />
-      <entry key="S10" value="58.830516121620626" />
-      <entry key="S30" value="75.22864445777087" />
-      <entry key="S60" value="80.74807451125648" />
-      <entry key="M2" value="95.12795540830363" />
-      <entry key="M5" value="198.21892959818922" />
-      <entry key="M10" value="361.55412824971665" />
-      <entry key="M15" value="471.2111157035695" />
-      <entry key="M30" value="638.9506539312231" />
-      <entry key="H1" value="756.6356006324753" />
-      <entry key="H2" value="829.472820447809" />
-      <entry key="H4" value="923.3895286680976" />
-      <entry key="D1" value="2241.812069239432" />
-      <entry key="W1" value="3242.21286968162" />
+      <entry key="MS100" value="1.000000009562268" />
+      <entry key="MS500" value="1.0248950030089246" />
+      <entry key="S2" value="1.3972172000480523" />
+      <entry key="S5" value="1.6912119190481818" />
+      <entry key="S10" value="1.8314728427122318" />
+      <entry key="S30" value="2.790682964070709" />
+      <entry key="S60" value="11.966128579969013" />
+      <entry key="M2" value="45.50294430169663" />
+      <entry key="M5" value="167.1481083663568" />
+      <entry key="M10" value="381.54811622178363" />
+      <entry key="M15" value="565.798116240175" />
+      <entry key="M30" value="916.3783981735344" />
+      <entry key="H1" value="1212.3140049588235" />
+      <entry key="H2" value="1411.2508584285495" />
+      <entry key="H4" value="1577.3843913927055" />
+      <entry key="D1" value="2955.2772473292835" />
+      <entry key="W1" value="3979.4148271001836" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -79,23 +79,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8349648300306673" />
-      <entry key="MS500" value="6.6280646474111515" />
-      <entry key="S2" value="21.820499746230084" />
-      <entry key="S5" value="42.76658204323209" />
-      <entry key="S10" value="58.8087406599653" />
-      <entry key="S30" value="75.21931151655394" />
-      <entry key="S60" value="80.74305767037124" />
-      <entry key="M2" value="95.12498201945945" />
-      <entry key="M5" value="198.2164156325231" />
-      <entry key="M10" value="361.5518253469854" />
-      <entry key="M15" value="471.20910977970874" />
-      <entry key="M30" value="638.9492875017063" />
-      <entry key="H1" value="756.6347884317927" />
-      <entry key="H2" value="829.472373505064" />
-      <entry key="H4" value="923.3892685353283" />
-      <entry key="D1" value="2241.8119271190485" />
-      <entry key="W1" value="3242.212838760361" />
+      <entry key="MS100" value="0.88884269027595" />
+      <entry key="MS500" value="1.0013631177388669" />
+      <entry key="S2" value="1.3903802843801476" />
+      <entry key="S5" value="1.6881875625901719" />
+      <entry key="S10" value="1.8298918578630985" />
+      <entry key="S30" value="2.790022074584983" />
+      <entry key="S60" value="11.965160428558743" />
+      <entry key="M2" value="45.50119892903264" />
+      <entry key="M5" value="167.1453247569457" />
+      <entry key="M10" value="381.5449148590535" />
+      <entry key="M15" value="565.7949987295138" />
+      <entry key="M30" value="916.3759409413008" />
+      <entry key="H1" value="1212.312407393453" />
+      <entry key="H2" value="1411.2499367619564" />
+      <entry key="H4" value="1577.3838712412617" />
+      <entry key="D1" value="2955.2770589598604" />
+      <entry key="W1" value="3979.4147893567056" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -109,31 +109,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feat/us-3/projeto-final&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;npm.dev.executor&quot;: &quot;Run&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;ml.llm.LLMThirdPartyAiProvidersConfigurable&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;F:\\Desenvolvimento\\Hotel-Engenharia-Software-Jackson\\node_modules\\typescript\\lib&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "feat/us-3/projeto-final",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "npm.dev.executor": "Debug",
+    "settings.editor.selected.configurable": "ml.llm.LLMThirdPartyAiProvidersConfigurable",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "F:\\IDEs jetbrains\\WebStorm\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="dev" type="js.build_tools.npm" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
@@ -175,6 +175,9 @@
       <workItem from="1792461993583" duration="126000" />
       <workItem from="1792951996099" duration="6128000" />
       <workItem from="1793152683969" duration="8007000" />
+      <workItem from="1793474339796" duration="1889000" />
+      <workItem from="1793829586908" duration="1577000" />
+      <workItem from="1796090812030" duration="1239000" />
     </task>
     <task id="LOCAL-00001" summary="Versão 1  projeto de hotel">
       <option name="closed" value="true" />
@@ -224,7 +227,111 @@
       <option name="project" value="LOCAL" />
       <updated>1791416699562</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="alteração 12/10/2026">
+      <option name="closed" value="true" />
+      <created>1791847271662</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1791847271662</updated>
+    </task>
+    <task id="LOCAL-00008" summary="alteração 12/10/2026">
+      <option name="closed" value="true" />
+      <created>1791848253489</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1791848253489</updated>
+    </task>
+    <task id="LOCAL-00009" summary="alteração 12/10/2026">
+      <option name="closed" value="true" />
+      <created>1791852575610</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1791852575610</updated>
+    </task>
+    <task id="LOCAL-00010" summary="alteração 12/10/2026">
+      <option name="closed" value="true" />
+      <created>1791852598197</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1791852598197</updated>
+    </task>
+    <task id="LOCAL-00011" summary="alteração 12/10/2026">
+      <option name="closed" value="true" />
+      <created>1792454295490</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1792454295490</updated>
+    </task>
+    <task id="LOCAL-00012" summary="alteração 19/10/2026">
+      <option name="closed" value="true" />
+      <created>1792455300205</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1792455300205</updated>
+    </task>
+    <task id="LOCAL-00013" summary="alteração 19/10/2026">
+      <option name="closed" value="true" />
+      <created>1793154819902</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1793154819902</updated>
+    </task>
+    <task id="LOCAL-00014" summary="alteração 27/10/2026">
+      <option name="closed" value="true" />
+      <created>1793154833809</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1793154833809</updated>
+    </task>
+    <task id="LOCAL-00015" summary="alteração 27/10/2026">
+      <option name="closed" value="true" />
+      <created>1793156141503</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1793156141503</updated>
+    </task>
+    <task id="LOCAL-00016" summary="alteração 28/10/2026">
+      <option name="closed" value="true" />
+      <created>1793227257579</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1793227257579</updated>
+    </task>
+    <task id="LOCAL-00017" summary="alteração 28/10/2026">
+      <option name="closed" value="true" />
+      <created>1793227263107</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1793227263107</updated>
+    </task>
+    <task id="LOCAL-00018" summary="alteração 28/10/2026">
+      <option name="closed" value="true" />
+      <created>1793328164872</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1793328164872</updated>
+    </task>
+    <task id="LOCAL-00019" summary="alteração 30/11/2026">
+      <option name="closed" value="true" />
+      <created>1796091769613</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1796091769613</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -245,7 +352,11 @@
     <MESSAGE value="Versão 1  projeto de hotel" />
     <MESSAGE value="Correções de erros de projeto" />
     <MESSAGE value="teste de segurança" />
-    <MESSAGE value="Atualização Projeto" />
-    <option name="LAST_COMMIT_MESSAGE" value="Atualização Projeto" />
+    <MESSAGE value="alteração 12/10/2026" />
+    <MESSAGE value="alteração 19/10/2026" />
+    <MESSAGE value="alteração 27/10/2026" />
+    <MESSAGE value="alteração 28/10/2026" />
+    <MESSAGE value="alteração 30/11/2026" />
+    <option name="LAST_COMMIT_MESSAGE" value="alteração 30/11/2026" />
   </component>
 </project>

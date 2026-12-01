@@ -102,6 +102,11 @@ export default function Hospedagens() {
   const selectedConsumptions = selected
     ? consumptions.filter((item) => item.stayId === selected.id)
     : []
+
+  const stayHistory = (selected?.history ?? []).filter(
+    (entry) => entry.type !== "Consumo" && entry.type !== "Estorno de consumo",
+  )
+
   const packageBenefits = reservation?.packageSnapshot?.structuredBenefits ?? []
   const received = reservation
     ? receipts
@@ -252,6 +257,8 @@ export default function Hospedagens() {
         <Modal
           wide
           title={`Hospedagem ${selected.code}`}
+          description="Acompanhe os dados da estadia, lançamentos e movimentações do quarto."
+          className="stay-management-dialog"
           onClose={() => setModal(null)}
         >
           {message && (
@@ -267,10 +274,7 @@ export default function Hospedagens() {
               value={selected.companions.filter(Boolean).join(", ") || "Nenhum"}
             />
             <Info label="Origem" value={selected.origin ?? "Reserva"} />
-            <Info
-              label="Quarto"
-              value={`${room?.number ?? "—"} · ${room?.category ?? "—"}`}
-            />
+            <Info label="Situação" value={selected.status} />
             <Info
               label="Entrada"
               value={new Date(selected.checkedInAt).toLocaleString("pt-BR")}
@@ -353,95 +357,147 @@ export default function Hospedagens() {
                 item.responsible ?? "—",
               ])}
           />
-          <div className="flex items-center justify-between gap-4">
-            <div>
-              <SectionTitle>Consumos lançados</SectionTitle>
-              <p className="text-body">
-                Registre produtos do frigobar/estoque ou serviços consumidos
-                nesta hospedagem.
-              </p>
-            </div>
-            <Btn
-              onClick={() =>
-                window.dispatchEvent(
-                  new CustomEvent("hotel:open-consumptions", {
-                    detail: selected.id,
-                  }),
-                )
-              }
-            >
-              Ir para Consumos
-            </Btn>
-          </div>
-          <Table
-            headers={[
-              "Item",
-              "Categoria",
-              "Qtd.",
-              "Unitário",
-              "Total",
-              "Situação",
-              "Ação",
-            ]}
-            rows={selectedConsumptions.map((item) => [
-              item.service,
-              item.category ?? "Serviço",
-              String(item.quantity ?? 1),
-              formatMoney(item.unitPrice ?? item.value),
-              formatMoney(item.value),
-              <Badge label={item.status ?? "Lançado"} />,
-              item.status !== "Estornado" ? (
-                <Btn
-                  small
-                  variant="danger"
-                  onClick={() => {
-                    setReverse({
-                      id: item.id,
-                      reason: "",
-                      responsible: "Recepção",
-                    })
-                    setModal("reverse")
-                  }}
-                >
-                  Estornar
-                </Btn>
-              ) : (
-                "—"
-              ),
-            ])}
-          />
-          <SectionTitle>Quarto e histórico</SectionTitle>
-          <div className="summary-grid">
-            <Info label="Quarto atual" value={room?.number ?? "—"} />
-            <Info
-              label="Capacidade"
-              value={`${room?.capacity ?? 0} hóspedes`}
-            />
-            <Info
-              label="Histórico"
-              value={`${selected.history?.length ?? 1} movimentação(ões)`}
-            />
-          </div>
-          <Btn
-            small
-            variant="secondary"
-            onClick={() =>
-              window.dispatchEvent(
-                new CustomEvent("hotel:open-room-map", { detail: selected.id }),
-              )
-            }
+          <section
+            className="stay-consumptions"
+            aria-labelledby="stay-consumptions-title"
           >
-            Trocar quarto no mapa
-          </Btn>
-          <div className="detail-list">
-            {selected.history?.map((entry) => (
-              <p key={`${entry.at}-${entry.type}`}>
-                <strong>{entry.type}</strong> ·{" "}
-                {new Date(entry.at).toLocaleString("pt-BR")} ·{" "}
-                {entry.description}
-              </p>
-            ))}
-          </div>
+            <div className="stay-section-heading">
+              <h3 id="stay-consumptions-title" className="section-title">
+                Consumos
+              </h3>
+              <Btn
+                small
+                variant="secondary"
+                onClick={() =>
+                  window.dispatchEvent(
+                    new CustomEvent("hotel:open-consumptions", {
+                      detail: selected.id,
+                    }),
+                  )
+                }
+              >
+                Ir para Consumos
+              </Btn>
+            </div>
+            <Table
+              caption="Consumos da hospedagem"
+              headers={["Item", "Qtd.", "Valor cobrado", "Situação", "Ação"]}
+              columnAlignments={["left", "center", "right", "left", "right"]}
+              emptyMessage="Nenhum consumo lançado."
+              rows={selectedConsumptions.map((item) => [
+                <div className="stay-consumption-cell">
+                  <strong>{item.service}</strong>
+                  {item.description && item.description !== item.service && (
+                    <span>{item.description}</span>
+                  )}
+                  <span>
+                    {item.category ?? "Serviço"} ·{" "}
+                    <time dateTime={item.createdAt}>
+                      {new Date(item.createdAt).toLocaleString("pt-BR", {
+                        dateStyle: "short",
+
+                        timeStyle: "short",
+                      })}
+                    </time>
+                  </span>
+                </div>,
+
+                String(item.quantity ?? 1),
+
+                formatMoney(item.value),
+
+                <div className="stay-consumption-cell">
+                  <Badge
+                    label={
+                      item.status === "Estornado" ? "Cancelado" : "Lançado"
+                    }
+                  />
+                  {item.reversalReason && <span>{item.reversalReason}</span>}
+                </div>,
+
+                item.status !== "Estornado" && selected.status === "Ativa" ? (
+                  <Btn
+                    small
+                    variant="danger"
+                    confirmAction={false}
+                    ariaLabel={`Cancelar consumo de ${item.service}`}
+                    onClick={() => {
+                      setMessage("")
+
+                      setReverse({
+                        id: item.id,
+                        reason: "",
+                        responsible: "Recepção",
+                      })
+
+                      setModal("reverse")
+                    }}
+                  >
+                    Cancelar
+                  </Btn>
+                ) : (
+                  "—"
+                ),
+              ])}
+            />
+          </section>
+          <section
+            className="stay-room-history"
+            aria-labelledby="stay-room-history-title"
+          >
+            <div className="stay-section-heading">
+              <h3 id="stay-room-history-title" className="section-title">
+                {stayHistory.length > 0 ? "Quarto e histórico" : "Quarto"}
+              </h3>
+              <Btn
+                small
+                variant="secondary"
+                onClick={() =>
+                  window.dispatchEvent(
+                    new CustomEvent("hotel:open-room-map", {
+                      detail: selected.id,
+                    }),
+                  )
+                }
+              >
+                Trocar quarto no mapa
+              </Btn>
+            </div>
+            <div className="summary-grid stay-room-summary">
+              <Info
+                label="Quarto atual"
+                value={room ? `${room.number} · ${room.category}` : "—"}
+              />
+              <Info
+                label="Capacidade"
+                value={`${room?.capacity ?? 0} hóspedes`}
+              />
+            </div>
+            {stayHistory.length > 0 && (
+              <div
+                className="stay-timeline"
+                aria-label="Histórico de movimentações"
+              >
+                {stayHistory.map((entry) => (
+                  <article
+                    className="stay-timeline-item"
+                    key={`${entry.at}-${entry.type}`}
+                  >
+                    <span className="stay-timeline-marker" aria-hidden="true" />
+                    <div className="stay-timeline-content">
+                      <div className="stay-timeline-meta">
+                        <strong>{entry.type}</strong>
+                        <time dateTime={entry.at}>
+                          {new Date(entry.at).toLocaleString("pt-BR")}
+                        </time>
+                      </div>
+                      <p>{entry.description}</p>
+                    </div>
+                  </article>
+                ))}
+              </div>
+            )}
+          </section>
           <FormActions>
             <Btn variant="ghost" onClick={() => setModal(null)}>
               Fechar
@@ -669,7 +725,14 @@ export default function Hospedagens() {
         </Modal>
       )}
       {modal === "reverse" && (
-        <Modal title="Estornar consumo" onClose={() => setModal("manage")}>
+        <Modal
+          title="Cancelar consumo"
+          onClose={() => {
+            setMessage("")
+            setModal("manage")
+          }}
+        >
+          {message && <Alert type="error">{message}</Alert>}
           <Textarea
             label="Motivo *"
             value={reverse.reason}
@@ -682,15 +745,22 @@ export default function Hospedagens() {
             onChange={(responsible) => setReverse({ ...reverse, responsible })}
           />
           <FormActions>
-            <Btn variant="ghost" onClick={() => setModal("manage")}>
-              Cancelar
+            <Btn
+              variant="ghost"
+              onClick={() => {
+                setMessage("")
+                setModal("manage")
+              }}
+            >
+              Voltar
             </Btn>
             <Btn
               variant="danger"
+              confirmAction={false}
               disabled={!reverse.reason.trim()}
               onClick={saveReverse}
             >
-              Confirmar estorno
+              Confirmar cancelamento
             </Btn>
           </FormActions>
         </Modal>
