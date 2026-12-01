@@ -98,6 +98,40 @@
 .app-dialog .reservation-summary { margin: 0; padding: 20px; border-color: var(--dialog-border); background: var(--dialog-soft); }
 .app-dialog .summary-item { min-width: 0; padding: 8px; }
 .app-dialog .summary-item strong { overflow-wrap: anywhere; }
+.stay-management-dialog .modal-panel { --dialog-width: 900px; }
+.stay-management-dialog .modal-content { gap: 24px; }
+.stay-management-dialog .section-title { margin-bottom: 0; }
+.stay-management-dialog .summary-grid { gap: 10px; }
+.stay-management-dialog .summary-item {
+  min-height: 76px;
+  padding: 14px;
+  border: 1px solid var(--dialog-border);
+  border-radius: 10px;
+  background: linear-gradient(145deg, #fff, var(--dialog-soft));
+}
+.stay-management-dialog .summary-item span { font-size: 11px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
+.stay-management-dialog .summary-item strong { margin-top: 4px; font-size: 14px; line-height: 1.45; }
+.stay-section-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 16px; }
+.stay-management-dialog .stay-section-heading .section-title { padding: 0; border: 0; }
+.stay-consumptions { display: grid; gap: 10px; }
+.stay-consumptions .ds-table :is(th, td) { padding: 8px 12px; }
+.stay-consumptions .ds-table th { font-size: 11px; letter-spacing: .02em; }
+.stay-consumption-cell { display: grid; justify-items: start; gap: 2px; overflow-wrap: anywhere; }
+.stay-consumption-cell strong { color: var(--text-strong); }
+.stay-consumption-cell > span:not(.status-badge) { color: var(--dialog-muted); font-size: 11px; }
+.stay-room-history { display: grid; gap: 16px; padding: 20px; border: 1px solid var(--dialog-border); border-radius: 12px; background: var(--dialog-soft); }
+.stay-management-dialog .stay-room-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stay-room-summary .summary-item { min-height: 70px; background: var(--bg-card); }
+.stay-timeline { display: grid; gap: 0; margin-top: 2px; }
+.stay-timeline-item { position: relative; display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 10px; min-width: 0; padding: 0 0 16px; }
+.stay-timeline-item:last-child { padding-bottom: 0; }
+.stay-timeline-item:not(:last-child)::after { position: absolute; top: 18px; bottom: 0; left: 8px; width: 1px; background: #cbd5c3; content: ""; }
+.stay-timeline-marker { z-index: 1; width: 9px; height: 9px; margin-top: 5px; margin-left: 4px; border: 2px solid var(--bg-card); border-radius: 50%; background: var(--brand-700); box-shadow: 0 0 0 1px #b8c8ae; }
+.stay-timeline-content { min-width: 0; padding: 12px 14px; border: 1px solid var(--dialog-border); border-radius: 9px; background: var(--bg-card); }
+.stay-timeline-meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px 12px; }
+.stay-timeline-meta strong { color: var(--text-strong); font-size: 13px; }
+.stay-timeline-meta time { color: var(--dialog-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.stay-timeline-content p { margin: 5px 0 0; color: var(--text-body); font-size: 13px; line-height: 1.5; }
 .app-dialog .ds-tabs { flex-wrap: nowrap; gap: 12px; overflow-x: auto; scrollbar-width: thin; }
 .app-dialog .ds-tabs button { flex-shrink: 0; min-height: 40px; padding-inline: 8px; font-size: 12px; }
 .app-dialog .check-field, .app-dialog label:has(> input[type=checkbox]) { display: flex; align-items: center; gap: 8px; color: var(--text-body); font-size: 13px; line-height: 1.5; }
@@ -121,6 +155,10 @@
 @container dialog (max-width: 560px) {
   .app-dialog .form-grid, .app-dialog .summary-grid, .app-dialog .dialog-choice-list { grid-template-columns: minmax(0, 1fr) !important; }
   .app-dialog .management-financial-summary { grid-template-columns: minmax(0, 1fr); }
+}
+@container dialog (max-width: 520px) {
+  .stay-room-history { padding: 16px; }
+  .stay-timeline-content { padding: 11px 12px; }
 }
 @media (max-width: 767px) {
   .app-dialog { --dialog-padding: 20px; --dialog-gap: 16px; padding: 16px; }

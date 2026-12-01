@@ -1414,6 +1414,17 @@ export default function Funcionarios() {
         onChange={switchTab}
       />
 
+      <div className="grid gap-3 rounded-xl border border-[var(--border)] bg-[var(--bg-card)] p-4 md:grid-cols-2">
+        <div className="border-b border-[var(--border)] pb-3 md:border-r md:border-b-0 md:pb-0 md:pr-4">
+          <p className="text-sm font-bold text-[var(--text-strong)]">Cargo = função fixa</p>
+          <p className="mt-1 text-sm text-muted">Define a função da pessoa na equipe, como Camareira ou Recepcionista.</p>
+        </div>
+        <div>
+          <p className="text-sm font-bold text-[var(--text-strong)]">Atribuição = tarefa vinculada</p>
+          <p className="mt-1 text-sm text-muted">É uma atividade específica, com período e prioridade, atribuída a um funcionário.</p>
+        </div>
+      </div>
+
       {notice && (
         <Alert type={notice.startsWith("Não") ? "warning" : "success"}>
           {notice}
@@ -1630,6 +1641,7 @@ export default function Funcionarios() {
             <Table
               headers={[
                 "Funcionário",
+                "Cargo",
                 "Atribuição",
                 "Período",
                 "Prioridade",
@@ -1637,7 +1649,14 @@ export default function Funcionarios() {
                 "Ações",
               ]}
               rows={atribuicoesFiltradas.map((item) => [
-                funcionarioNome(item.funcionarioId),
+                <div>
+                  <p className="font-bold text-primary">{funcionarioNome(item.funcionarioId)}</p>
+                  <p className="text-xs text-muted">Responsável pela tarefa</p>
+                </div>,
+
+                cargoNome(
+                  funcionarios.find((funcionario) => funcionario.id === item.funcionarioId)?.cargoId ?? 0,
+                ),
 
                 <div>
                   <p className="font-bold text-primary">{item.titulo}</p>
@@ -2175,11 +2194,11 @@ export default function Funcionarios() {
             }
             intent="create"
             size="md"
-            description="Vincule a atividade ao funcionário e defina o período e a prioridade."
+            description="A atribuição é uma tarefa, não altera o cargo do funcionário. Vincule a atividade, o período e a prioridade."
           >
             <FormGrid cols={2}>
               <Select
-                label="Funcionário *"
+                label="Funcionário responsável *"
                 value={formAtribuicao.funcionarioId}
                 onChange={(event) =>
                   setFormAtribuicao((current) => ({
@@ -2197,8 +2216,13 @@ export default function Funcionarios() {
                     </option>
                   ))}
               </Select>
+              <div className="rounded-lg border border-[var(--border)] bg-[var(--brand-100)] px-3 py-2 text-sm text-[var(--text-body)]">
+                Cargo atual: {formAtribuicao.funcionarioId
+                  ? cargoNome(funcionarios.find((item) => item.id === Number(formAtribuicao.funcionarioId))?.cargoId ?? 0)
+                  : "selecione um funcionário"}
+              </div>
               <Input
-                label="Título *"
+                label="Tarefa / atribuição *"
                 value={formAtribuicao.titulo}
                 onChange={(event) =>
                   setFormAtribuicao((current) => ({
