@@ -1,11 +1,13 @@
 import type { User } from "../App";
 import type { Page } from "./AppShell";
+import { Btn, Icon } from "./ui";
 
 const SERIF = "'Inria Serif', Georgia, serif";
 
 const pageTitles: Record<Page, string> = {
   dashboard:    "Dashboard",
   hospedes:     "Hóspedes",
+  hospedagens:  "Hospedagens",
   reservas:     "Reservas",
   quartos:      "Quartos",
   checkinout:   "Check-in / Check-out",
@@ -27,10 +29,11 @@ type Props = {
   onLogout: () => void;
   onMenuToggle: () => void;
   currentPage: Page;
+  onPresent: () => void;
 };
 
-export default function TopBar({ user, onLogout, onMenuToggle, currentPage }: Props) {
-  const today = "30/09/2026";
+export default function TopBar({ user, onLogout, onMenuToggle, currentPage, onPresent }: Props) {
+  const today = new Date().toLocaleDateString("pt-BR");
 
   return (
     <header
@@ -51,6 +54,7 @@ export default function TopBar({ user, onLogout, onMenuToggle, currentPage }: Pr
         {/* Hamburger */}
         <button
           onClick={onMenuToggle}
+          aria-label="Alternar menu de navegação"
           style={{
             width: "36px",
             height: "36px",
@@ -109,6 +113,9 @@ export default function TopBar({ user, onLogout, onMenuToggle, currentPage }: Pr
 
       {/* Right */}
       <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
+        <div className="presentation-trigger">
+          <Btn variant="secondary" small ariaLabel="Tour do Sistema" onClick={onPresent}><Icon name="presentation" size={16} /><span>Tour do Sistema</span></Btn>
+        </div>
         {/* User info */}
         <div style={{ textAlign: "right", display: "flex", flexDirection: "column" }}>
           <p

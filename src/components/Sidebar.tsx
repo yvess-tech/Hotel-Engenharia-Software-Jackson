@@ -31,6 +31,7 @@ const navItems: NavItem[] = [
   { id: "reservas",     label: "Reservas",              icon: calendarCheckIcon, group: "Recepção" },
   { id: "quartos",      label: "Quartos",               icon: bedDoubleIcon, group: "Recepção" },
   { id: "checkinout",   label: "Check-in / Check-out",  icon: keyRoundIcon, group: "Recepção" },
+  { id: "hospedagens",  label: "Hospedagens",            icon: bedDoubleIcon, group: "Recepção" },
   { id: "consumos",     label: "Consumos",              icon: conciergeBellIcon, group: "Serviços" },
   { id: "estoque",      label: "Estoque",               icon: packageIcon, group: "Serviços" },
   { id: "pacotes",      label: "Pacotes",               icon: giftIcon, group: "Serviços" },
@@ -160,7 +161,8 @@ export default function Sidebar({ currentPage, onNavigate, isOpen, allowedPages 
                     key={item.id}
                     className={`nav-item${active ? " active" : ""}${isOpen ? "" : " nav-item--collapsed"}`}
                     onClick={() => onNavigate(item.id)}
-                    title={!isOpen ? item.label : undefined}
+                    title={item.label}
+                    aria-label={item.label}
                     aria-current={active ? "page" : undefined}
                   >
                     <span
